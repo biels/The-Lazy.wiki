@@ -1,2 +1,3 @@
 Benvinguts a la wiki de the lazy!
-[EE](Base-de-dades-MySQL)
+
+[Esquema de la base de dades](Base-de-dades-MySQL)
